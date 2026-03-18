@@ -1,0 +1,106 @@
+.edu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.1), rgba(176, 38, 255, 0.1));
+  border-radius: 20px;
+  margin-bottom: 30px;
+  box-shadow: inset 0 0 20px rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  color: var(--accent-color);
+  filter: drop-shadow(0 0 5px var(--accent-glow));
+}
+
+.edu-date {
+  display: inline-block;
+  padding: 8px 16px;
+  background: rgba(176, 38, 255, 0.1);
+  color: var(--purple-accent);
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  border: 1px solid rgba(176, 38, 255, 0.2);
+}
+
+.edu-content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.edu-content h4 {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.pub-list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.pub-list li {
+  margin-bottom: 30px;
+  padding-left: 30px;
+  border-left: 3px solid rgba(255,255,255,0.05);
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.pub-list li:hover {
+  border-color: var(--accent-color);
+  padding-left: 40px;
+}
+
+.pub-list li::before {
+  content: '';
+  position: absolute;
+  left: -9px;
+  top: 5px;
+  width: 15px;
+  height: 15px;
+  background: var(--bg-color);
+  border: 3px solid var(--accent-color);
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.pub-list li:hover::before {
+  opacity: 1;
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.pub-list strong {
+  display: block;
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.pub-list li:hover strong {
+  color: var(--accent-color);
+}
+
+.pub-list span {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}

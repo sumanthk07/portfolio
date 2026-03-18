@@ -1,0 +1,24 @@
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skills-category card" *ngFor="let cat of categories">
+        <div class="category-header">
+          <div class="category-icon-wrap" [style.background]="cat.gradient">
+            <span class="category-emoji">{{ cat.emoji }}</span>
+          </div>
+          <h3>{{ cat.title }}</h3>
+        </div>
+        <div class="skill-tiles">
+          <div class="skill-tile" *ngFor="let skill of cat.skills; let j = index"
+               [style.--delay]="(j * 0.08) + 's'"
+               [style.--glow]="cat.glowColor"
+               [style.--gradient]="cat.gradient">
+            <i [class]="skill.icon" class="tile-icon"></i>
+            <span class="tile-name">{{ skill.name }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

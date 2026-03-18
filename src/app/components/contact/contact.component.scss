@@ -1,0 +1,103 @@
+.contact-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.reach-out {
+  font-size: 1.3rem;
+  margin-bottom: 50px;
+  line-height: 1.8;
+  color: #cdd6f4;
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.method-card {
+  display: flex;
+  align-items: center;
+  padding: 20px 30px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  text-decoration: none;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.method-card:hover {
+  background: rgba(176, 38, 255, 0.05);
+  border-color: var(--purple-accent);
+  transform: translateX(15px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(176, 38, 255, 0.15);
+}
+
+.method-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.1), rgba(176, 38, 255, 0.1));
+  border-radius: 50%;
+  color: #fff;
+  margin-right: 25px;
+  transition: all 0.4s ease;
+}
+
+.method-card:hover .method-icon {
+  background: var(--purple-accent);
+  box-shadow: 0 0 20px rgba(176, 38, 255, 0.4);
+  transform: rotate(10deg);
+}
+
+.method-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.method-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.method-text .label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.method-text .value {
+  font-size: 1.2rem;
+  color: #fff;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.method-card:hover .method-text .value {
+  color: var(--accent-color);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 80px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-bottom p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}

@@ -1,0 +1,15 @@
+<!-- Custom cursor -->
+<div class="cursor-dot" [style.left.px]="cursorX" [style.top.px]="cursorY"></div>
+<div class="cursor-ring" [class.hovering]="isHovering" [style.left.px]="cursorRingX" [style.top.px]="cursorRingY"></div>
+
+<app-particles></app-particles>
+<app-navbar></app-navbar>
+<main (mouseenter)="onLinkLeave()" >
+  <app-hero></app-hero>
+  <app-about></app-about>
+  <app-experience></app-experience>
+  <app-skills></app-skills>
+  <app-education></app-education>
+  <app-contact></app-contact>
+</main>
+<router-outlet></router-outlet>
